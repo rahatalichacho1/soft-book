@@ -34,16 +34,15 @@ app.add_middleware(
 # ============================================
 
 # Azure OpenAI (Premium users ke liye)
-AZURE_ENDPOINT = "https://rahat-mgau1qoj-eastus2.cognitiveservices.azure.com/"
-DEPLOYMENT_NAME = "gpt-4o"
-API_VERSION = "2024-12-01-preview"
+AZURE_ENDPOINT = 
+DEPLOYMENT_NAME = 
+API_VERSION = 
 API_KEYS = {
     "endpoint1": 
 }
 
 # GROQ API (Free & Fast)
-GROQ_API_KEY = 
-GROQ_MODEL = 
+GROQ_API_KEY = GROQ_MODEL = 
 
 # Quota limits
 QUOTA_CONFIG = {
