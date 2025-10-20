@@ -1,19 +1,23 @@
-# Ignore environment and secret files
-.env
-*.env
-
-# Ignore Python virtual environments
-venv/
-.venv/
-
-# Ignore cache and compiled files
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.env
+venv/
+.env/
+myenv/
+*.sqlite3
 
-# Ignore system and editor files
+# Node
+node_modules/
+.env.local
+.env.development
+.env.production
+*.log
+
+# System
 .DS_Store
-.vscode/
-.idea/
+dist/
+build/
 
